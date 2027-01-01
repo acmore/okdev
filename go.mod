@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/ProtonMail/go-crypto v1.5.2
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/gliderlabs/ssh v0.3.8
 	github.com/golang/snappy v1.0.0
 	github.com/pkg/sftp v1.13.12
